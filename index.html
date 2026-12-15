@@ -305,7 +305,7 @@
     .header-inner { padding: 8px 10px; gap: 10px; }
     nav { gap: 7px; font-size: 0.7rem; }
   }
-  section { scroll-margin-top: 52px; }
+  [id] { scroll-margin-top: 88px; }
 
   .container {
     max-width: 1080px;
@@ -826,7 +826,7 @@
   .faq-answer p:last-child { margin-bottom: 0; }
 </style>
 </head>
-<body>
+<body id="top">
 
 <header>
   <div class="header-inner">
@@ -834,9 +834,8 @@
       <img class="brand-logo" src="logo.png" alt="홍천 중앙기름집 로고" />
     </a>
     <nav>
-      <a href="#intro">노포이야기</a>
+      <a href="#top">홈</a>
       <a href="#products">상품</a>
-      <a href="#pressing">맞춤착유</a>
       <a href="#wholesale">식당조리용</a>
       <a href="#location">오시는 길</a>
       <a href="#faq">자주묻는질문</a>
@@ -877,13 +876,13 @@
       <strong>제품 안내</strong>
       <span>다양한 깨 제품</span>
     </a>
-    <a class="quick-card" href="#pressing">
-      <strong>기름 짜기 서비스</strong>
-      <span>고객이 가져온 깨로 착유</span>
-    </a>
     <a class="quick-card" href="#wholesale">
       <strong>식당 조리용 안내</strong>
       <span>기름 1.5L · 들깨가루 1.5kg 추천</span>
+    </a>
+    <a class="quick-card" href="#pressing">
+      <strong>기름 짜기 서비스</strong>
+      <span>고객이 가져온 깨로 착유</span>
     </a>
     <a class="quick-card" href="#order">
       <strong>전화 주문 · 택배</strong>
@@ -1095,16 +1094,6 @@
       </ul>
     </div>
 
-    <div id="pressing" class="info-card">
-      <div class="info-pill">기름 짜기 서비스</div>
-      <p class="info-sub"><strong>좋은 깨로 신선하게, 원하는 방식으로</strong></p>
-      <ul class="info-list">
-        <li>엄선해 준비한 고품질 깨로 매장에서 바로 기름을 짜 드립니다.</li>
-        <li>직접 가져오신 참깨와 들깨도 오랜 노하우로 타지 않게 정성껏 착유해 드립니다.</li>
-        <li>공임 및 방문 접수·작업 시간은 전화(033-434-2915)로 편하게 문의해 주세요.</li>
-      </ul>
-    </div>
-
     <div id="wholesale" class="info-card">
       <div class="info-pill">식당 조리용 안내</div>
       <p class="info-sub"><strong>음식의 깊은 맛은 좋은 기름이 좌우합니다</strong></p>
@@ -1112,6 +1101,16 @@
         <li>가정이나 식당에서 조리용으로 쓰시기 좋은 1.5L 대용량 참기름·들기름과 껍질째 들깨가루(1.5kg)를 준비해 두고 있습니다.</li>
         <li>1967년부터 지켜온 노하우로 한결같이 고소한 참기름·들기름·들깨가루를 정직하게 만들고 있습니다.</li>
         <li>대용량(1.5L 기름 · 들깨가루 1.5kg) 조리용 구매 및 맞춤 착유 문의는 전화로 편하게 상담해 드립니다.</li>
+      </ul>
+    </div>
+
+    <div id="pressing" class="info-card">
+      <div class="info-pill">기름 짜기 서비스</div>
+      <p class="info-sub"><strong>좋은 깨로 신선하게, 원하는 방식으로</strong></p>
+      <ul class="info-list">
+        <li>엄선해 준비한 고품질 깨로 매장에서 바로 기름을 짜 드립니다.</li>
+        <li>직접 가져오신 참깨와 들깨도 오랜 노하우로 타지 않게 정성껏 착유해 드립니다.</li>
+        <li>공임 및 방문 접수·작업 시간은 전화(033-434-2915)로 편하게 문의해 주세요.</li>
       </ul>
     </div>
   </section>
@@ -1217,6 +1216,24 @@
       cards.forEach((card) => {
         card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
       });
+    });
+  });
+
+  // 메뉴·바로가기 클릭 시 실제 헤더 높이만큼 빼고 정확히 이동
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const hash = link.getAttribute('href');
+      if (!hash || hash === '#' || hash === '#top') {
+        event.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+      const target = document.querySelector(hash);
+      if (!target) return;
+      event.preventDefault();
+      const headerHeight = document.querySelector('header')?.getBoundingClientRect().height || 0;
+      const y = target.getBoundingClientRect().top + window.scrollY - headerHeight - 12;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
     });
   });
 </script>
