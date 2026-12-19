@@ -825,6 +825,98 @@
   }
   .faq-answer p { margin: 0 0 6px; }
   .faq-answer p:last-child { margin-bottom: 0; }
+
+  /* 기름 짜는 모습 영상 (네이버 클립) */
+  .press-clip {
+    margin: 12px 0 0;
+    text-align: center;
+    font-size: 0.86rem;
+    font-weight: 700;
+  }
+  .press-clip a {
+    color: var(--crimson);
+    text-decoration: underline;
+    text-decoration-color: var(--border);
+    text-underline-offset: 3px;
+  }
+  .clip-card {
+    margin-top: 20px;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+  .clip-thumb {
+    position: relative;
+    flex: 0 0 150px;
+    aspect-ratio: 9 / 16;
+    display: block;
+    background: var(--brown-deep);
+  }
+  .clip-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .clip-play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: rgba(44, 27, 13, 0.62);
+    border: 2px solid rgba(255, 253, 248, 0.9);
+    color: #FFFDF8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    padding-left: 3px;
+  }
+  .clip-body {
+    flex: 1;
+    min-width: 0;
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .clip-badge {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #FFFDF8;
+    background: var(--crimson);
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  .clip-body h2 {
+    font-family: 'Hahmlet', serif;
+    font-size: 1.3rem;
+    color: var(--brown-deep);
+    margin: 4px 0 0;
+    line-height: 1.35;
+  }
+  .clip-body p {
+    margin: 0 0 8px;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  @media (max-width: 560px) {
+    .clip-thumb { flex: 0 0 112px; }
+    .clip-play { width: 38px; height: 38px; font-size: 0.8rem; }
+    .clip-body { padding: 16px 14px; }
+    .clip-body h2 { font-size: 1.1rem; }
+    .clip-body p { font-size: 0.84rem; }
+    .clip-body .btn-primary { padding: 9px 13px; font-size: 0.84rem; }
+  }
 </style>
 </head>
 <body id="top">
@@ -1113,6 +1205,21 @@
         <li>직접 가져오신 참깨와 들깨도 오랜 노하우로 타지 않게 정성껏 착유해 드립니다.</li>
         <li>공임 및 방문 접수·작업 시간은 전화(033-434-2915)로 편하게 문의해 주세요.</li>
       </ul>
+      <p class="press-clip"><a href="https://naver.me/F2LlOYls" target="_blank" rel="noopener noreferrer">▶ 기름 짜는 모습 영상으로 보기 (네이버 클립)</a></p>
+    </div>
+  </section>
+
+  <!-- 기름 짜는 모습 영상 (네이버 클립) -->
+  <section id="video" class="clip-card" aria-label="기름 짜는 모습 영상">
+    <a class="clip-thumb" href="https://naver.me/F2LlOYls" target="_blank" rel="noopener noreferrer" aria-label="기름 짜는 모습 영상 보기 (네이버 클립 · 새 창)">
+      <img src="clip-pressing.jpg" width="360" height="640" alt="홍천 중앙기름집 기름 짜는 모습 네이버 클립 영상 썸네일" loading="lazy" />
+      <span class="clip-play" aria-hidden="true">▶</span>
+    </a>
+    <div class="clip-body">
+      <span class="clip-badge">네이버 클립 영상</span>
+      <h2>기름 짜는 모습, 영상으로 보세요</h2>
+      <p>가져오신 깨를 깨끗이 씻어 정성껏 볶고, 갓 짜낸 맑은 기름을 유리병에 바로 담아 드리는 모습을 짧은 영상에 담았습니다.</p>
+      <a class="btn-primary" href="https://naver.me/F2LlOYls" target="_blank" rel="noopener noreferrer">▶ 기름 짜는 모습 영상으로 보기 (네이버 클립)</a>
     </div>
   </section>
 
