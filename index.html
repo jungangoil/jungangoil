@@ -180,6 +180,48 @@
           "availability": "https://schema.org/InStock",
           "url": "https://jungangoil.kr/#products"
         }
+      },
+      {
+        "@type": "Product",
+        "name": "국산 들기름 선물세트 (350ml×2)",
+        "image": "https://jungangoil.kr/gift-set-perilla.jpg",
+        "url": "https://jungangoil.kr/#products",
+        "description": "국산 100% 들기름 350ml 2병을 크라프트 선물 상자에 담은 선물세트. 350ml 유리병 제품이라 매장 판매 전용(택배 불가)입니다.",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "KRW",
+          "price": "47000",
+          "availability": "https://schema.org/InStock",
+          "url": "https://jungangoil.kr/#products"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "국산 혼합 선물세트 (참기름+들기름 350ml×2)",
+        "image": "https://jungangoil.kr/gift-set-mixed.jpg",
+        "url": "https://jungangoil.kr/#products",
+        "description": "국산 100% 참기름 350ml와 들기름 350ml를 크라프트 선물 상자에 담은 혼합 선물세트. 350ml 유리병 제품이라 매장 판매 전용(택배 불가)입니다.",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "KRW",
+          "price": "54000",
+          "availability": "https://schema.org/InStock",
+          "url": "https://jungangoil.kr/#products"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "국산 참기름 선물세트 (350ml×2)",
+        "image": "https://jungangoil.kr/gift-set-sesame.jpg",
+        "url": "https://jungangoil.kr/#products",
+        "description": "국산 100% 참기름 350ml 2병을 크라프트 선물 상자에 담은 선물세트. 350ml 유리병 제품이라 매장 판매 전용(택배 불가)입니다.",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "KRW",
+          "price": "61000",
+          "availability": "https://schema.org/InStock",
+          "url": "https://jungangoil.kr/#products"
+        }
       }
     ]
   }
@@ -213,7 +255,7 @@
       "name": "식당 조리용 대용량이나 맞춤 착유도 가능한가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "가능합니다. 식당 조리용으로 쓰기 좋은 1.5L 대용량 참기름·들기름과 껍질째 들깨가루 1.5kg을 준비해 두고 있습니다. 직접 가져오신 참깨·들깨로 맞춤 착유도 해 드립니다. 공임과 방문 시간은 전화로 문의해 주세요."
+        "text": "가능합니다. 식당 조리용으로 쓰기 좋은 1.5L 대용량 참기름·들기름과 껍질째 들깨가루 1.5kg을 준비해 두고 있습니다. 직접 가져오신 참깨·들깨로 맞춤 착유도 해 드립니다. 미세척 해 온 깨는 추가 비용이 발생합니다. 공임과 방문 시간은 전화로 문의해 주세요."
       }
     }
   ]
@@ -583,6 +625,15 @@
     aspect-ratio: 1 / 1;
     object-fit: cover;
     background: var(--surface-warm);
+  }
+  .product-card.gift-card img {
+    aspect-ratio: 4 / 5;
+  }
+  .gift-note {
+    margin: 14px 0 0;
+    text-align: center;
+    font-size: 0.84rem;
+    color: var(--muted);
   }
   .product-body {
     padding: 12px 14px 14px;
@@ -1160,18 +1211,43 @@
         </div>
       </article>
 
-      <article class="product-card" data-cat="gift">
-        <img src="gift-set.jpg" alt="홍천 중앙기름집 명절·사은품 참기름·들기름 선물세트" />
+      <article class="product-card gift-card" data-cat="gift">
+        <img src="gift-set-perilla.jpg" alt="홍천 중앙기름집 국산 들기름 선물세트 (350ml 2병)" />
         <div class="product-body">
           <div>
-            <h3 class="product-title">명절·사은품 선물세트 (2병)</h3>
-            <p class="product-meta">두 병씩, 크라프트 상자에 담았습니다.<br />참기름 세트 · 혼합 세트 · 들기름 세트</p>
-            <p class="product-health">좋은 기름 한 병이 곧 건강 인사, 60년 정성으로 전하는 귀한 마음</p>
+            <h3 class="product-title">국산 들기름 선물세트 (350ml×2)</h3>
+            <p class="product-meta"><strong>47,000원</strong> · 국산 100%<br />소비기한: 제조일로부터 6개월</p>
+            <p class="product-health">갓 짜낸 국산 들기름의 고소함, 소중한 분께 전하는 건강한 마음</p>
           </div>
-          <span class="origin-tag">가격·대량 주문 전화 문의</span>
+          <span class="origin-tag">매장 판매 전용 · 택배 불가</span>
+        </div>
+      </article>
+
+      <article class="product-card gift-card" data-cat="gift">
+        <img src="gift-set-mixed.jpg" alt="홍천 중앙기름집 국산 혼합 선물세트 (참기름 350ml + 들기름 350ml)" />
+        <div class="product-body">
+          <div>
+            <h3 class="product-title">국산 혼합 선물세트 (참기름+들기름 350ml×2)</h3>
+            <p class="product-meta"><strong>54,000원</strong> · 국산 100%<br />소비기한: 참기름 1년 · 들기름 6개월</p>
+            <p class="product-health">참기름과 들기름, 두 가지 고소함을 한 상자에 담았습니다</p>
+          </div>
+          <span class="origin-tag">매장 판매 전용 · 택배 불가</span>
+        </div>
+      </article>
+
+      <article class="product-card gift-card" data-cat="gift">
+        <img src="gift-set-sesame.jpg" alt="홍천 중앙기름집 국산 참기름 선물세트 (350ml 2병)" />
+        <div class="product-body">
+          <div>
+            <h3 class="product-title">국산 참기름 선물세트 (350ml×2)</h3>
+            <p class="product-meta"><strong>61,000원</strong> · 국산 100%<br />소비기한: 제조일로부터 1년</p>
+            <p class="product-health">60년 정성으로 짜낸 국산 참기름, 격식 있는 선물 한 상자</p>
+          </div>
+          <span class="origin-tag">매장 판매 전용 · 택배 불가</span>
         </div>
       </article>
     </div>
+    <p class="gift-note">선물세트 3종은 모두 국산 100% 350ml 유리병 제품이라 매장 판매 전용(택배 불가)이며, 명절·사은품 대량 주문은 전화(033-434-2915)로 문의해 주세요.</p>
   </section>
 
   <!-- 3대 안내 카드 -->
@@ -1203,6 +1279,7 @@
       <ul class="info-list">
         <li>엄선해 준비한 고품질 깨로 매장에서 바로 기름을 짜 드립니다.</li>
         <li>직접 가져오신 참깨와 들깨도 오랜 노하우로 타지 않게 정성껏 착유해 드립니다.</li>
+        <li>미세척 해 온 깨는 추가 비용이 발생합니다.</li>
         <li>공임 및 방문 접수·작업 시간은 전화(033-434-2915)로 편하게 문의해 주세요.</li>
       </ul>
       <p class="press-clip"><a href="https://naver.me/FjmATkko" target="_blank" rel="noopener noreferrer">▶ 기름 짜는 모습 영상으로 보기 (네이버 클립)</a></p>
@@ -1279,7 +1356,7 @@
         <summary>식당 조리용 대용량이나 맞춤 착유도 가능한가요?</summary>
         <div class="faq-answer">
           <p>가능합니다. 식당 조리용으로 쓰기 좋은 1.5L 대용량 참기름·들기름과 껍질째 들깨가루 1.5kg을 준비해 두고 있습니다.</p>
-          <p>직접 가져오신 참깨·들깨로 맞춤 착유도 해 드립니다. 공임과 방문 시간은 전화로 문의해 주세요.</p>
+          <p>직접 가져오신 참깨·들깨로 맞춤 착유도 해 드립니다. 미세척 해 온 깨는 추가 비용이 발생합니다. 공임과 방문 시간은 전화로 문의해 주세요.</p>
         </div>
       </details>
     </div>
